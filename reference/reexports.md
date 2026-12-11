@@ -1,0 +1,24 @@
+# Objects exported from other packages
+
+These objects are imported from other packages. Follow the links below
+to see their documentation.
+
+- dplyr:
+
+  [`%>%`](https://dplyr.tidyverse.org/reference/reexports.html),
+  [`all_of`](https://dplyr.tidyverse.org/reference/reexports.html),
+  [`any_of`](https://dplyr.tidyverse.org/reference/reexports.html),
+  [`contains`](https://dplyr.tidyverse.org/reference/reexports.html),
+  [`ends_with`](https://dplyr.tidyverse.org/reference/reexports.html),
+  [`everything`](https://dplyr.tidyverse.org/reference/reexports.html),
+  [`last_col`](https://dplyr.tidyverse.org/reference/reexports.html),
+  [`matches`](https://dplyr.tidyverse.org/reference/reexports.html),
+  [`num_range`](https://dplyr.tidyverse.org/reference/reexports.html),
+  [`one_of`](https://dplyr.tidyverse.org/reference/reexports.html),
+  [`starts_with`](https://dplyr.tidyverse.org/reference/reexports.html)
+
+- rlang:
+
+  [`.data`](https://rlang.r-lib.org/reference/dot-data.html),
+  [`.env`](https://rlang.r-lib.org/reference/dot-data.html),
+  [`expr`](https://rlang.r-lib.org/reference/expr.html)
